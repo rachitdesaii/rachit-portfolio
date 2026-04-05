@@ -1,5 +1,6 @@
 .header {
   display: flex;
+  align-items: center;
   max-width: var(--cMaxWidth);
   width: var(--cWidth);
   justify-content: space-between;
@@ -11,6 +12,7 @@
   transform: translateX(-50%);
   top: 0;
   z-index: 9999;
+  gap: 30px;
 }
 .header ul {
   font-size: 12px;
@@ -22,6 +24,7 @@
   column-gap: 40px;
   row-gap: 8px;
   align-items: end;
+  order: 3;
 }
 .header ul li {
   margin-left: 0px;
@@ -31,19 +34,18 @@
   cursor: pointer;
 }
 .navbar-connect {
-  position: absolute;
   display: none;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
   font-size: 15px;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
   font-weight: 500;
+  order: 2;
+  margin-right: auto;
 }
 .navbar-title {
   font-weight: 700;
   font-size: 14px;
   letter-spacing: 0.2px;
+  order: 1;
 }
 @media only screen and (min-width: 500px) {
   .header {

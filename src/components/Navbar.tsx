@@ -1,14 +1,19 @@
-import { useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import HoverLinks from "./HoverLinks";
 import { gsap } from "gsap";
 import { ScrollSmoother } from "gsap/ScrollSmoother";
+import AvatarModal from "./AvatarModal";
 import "./styles/Navbar.css";
 
 gsap.registerPlugin(ScrollSmoother, ScrollTrigger);
 export let smoother: ScrollSmoother;
 
 const Navbar = () => {
+  const [isAvatarOpen, setIsAvatarOpen] = useState(false);
+  const [sourceRect, setSourceRect] = useState<DOMRect | null>(null);
+  const rdRef = useRef<HTMLAnchorElement>(null);
+
   useEffect(() => {
     smoother = ScrollSmoother.create({
       wrapper: "#smooth-wrapper",
@@ -41,25 +46,48 @@ const Navbar = () => {
     });
   }, []);
 
+  const handleAvatarOpen = (e: React.MouseEvent) => {
+    e.preventDefault();
+    if (rdRef.current) {
+      setSourceRect(rdRef.current.getBoundingClientRect());
+    }
+    setIsAvatarOpen(true);
+  };
+
   return (
     <>
       <div className="header">
-        <a href="/#" className="navbar-title" data-cursor="disable">
-          SV
-        </a>
         <a
-          href="https://linkedin.com/in/Shubham.linkedin"
+          href="mailto:rachitdesai12@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
-          target="_blank"
-          rel="noreferrer"
         >
-          linkedin.com/in/Shubham.linkedin
+          rachitdesai12@gmail.com
+        </a>
+        <a
+          href="/#"
+          ref={rdRef}
+          className="navbar-title"
+          data-cursor="disable"
+          onClick={handleAvatarOpen}
+          style={{ cursor: "pointer" }}
+        >
+          RD
         </a>
         <ul>
           <li>
             <a data-href="#about" href="#about">
               <HoverLinks text="ABOUT" />
+            </a>
+          </li>
+          <li>
+            <a data-href="#education" href="#education">
+              <HoverLinks text="EDUCATION" />
+            </a>
+          </li>
+          <li>
+            <a data-href="#certificates" href="#certificates">
+              <HoverLinks text="CERTIFICATES" />
             </a>
           </li>
           <li>
@@ -78,6 +106,12 @@ const Navbar = () => {
       <div className="landing-circle1"></div>
       <div className="landing-circle2"></div>
       <div className="nav-fade"></div>
+
+      <AvatarModal
+        isOpen={isAvatarOpen}
+        onClose={() => setIsAvatarOpen(false)}
+        sourceRect={sourceRect}
+      />
     </>
   );
 };

@@ -5,28 +5,52 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "Sugar App",
-    category: "React.js, Node.js, SQL",
+    title: "Online Examination System",
+    category: "Python, Django, Web Development",
     tools:
-      "Full-stack health tracking app, JWT auth, 8+ REST APIs, dashboard trends, sub-200ms APIs, 35% faster SQL reporting",
-    image: "/images/placeholder.webp",
-    link: "",
+      "A web-based system enabling digital exam creation, management, and evaluation through a structured and user-friendly interface.",
+    image: "/images/online_exam_system.png",
+    link: "https://github.com/rachitdesaii/online-examination-system.git",
   },
   {
-    title: "E-Commerce Product Catalog",
-    category: "React.js, Python (Flask), SQL",
+    title: "Easy Attendance App",
+    category: "Android Development, Kotlin",
     tools:
-      "Search/filter/sort SPA, Flask REST APIs, normalized SQL schema, pagination and lazy loading, 50% faster initial load",
-    image: "/images/placeholder.webp",
-    link: "",
+      "Android-based Attendance Management Application designed to simplify and digitize the process of recording and managing attendance.",
+    image: "/images/easy_attendance_app.png",
+    link: "https://github.com/rachitdesaii/easy-attendance-app.git",
   },
   {
-    title: "Student Result Management System",
-    category: "Java, SQL",
+    title: "Bank Management System (C++)",
+    category: "C++",
     tools:
-      "Desktop app for 500+ records, automated result computation, MySQL relational design, report generation, 60% less manual effort",
-    image: "/images/placeholder.webp",
-    link: "",
+      "Console-based system simulating basic banking operations (create, deposit, withdraw, inquiry) demonstrating OOP concepts.",
+    image: "/images/bank_management_cpp.png",
+    link: "https://github.com/rachitdesaii/bank-management-system-cpp.git",
+  },
+  {
+    title: "Database Application (.NET)",
+    category: ".NET Framework, SQL Server, C#",
+    tools:
+      "A .NET-based Database Application developed using C# to perform database operations such as insert, update, delete, and retrieve records using SQL Server.",
+    image: "/images/database_app_dotnet.png",
+    link: "https://github.com/rachitdesaii/database-application-dotnet.git",
+  },
+  {
+    title: "Static News Website (Frontend)",
+    category: "HTML, CSS, JavaScript",
+    tools:
+      "A responsive multi-category News Website built with HTML, CSS, and JavaScript, featuring sections for General, Sports, Technology, Government, and Entertainment news with clean navigation and an organized layout.",
+    image: "/images/news_website_frontend.png",
+    link: "https://github.com/rachitdesaii/static-newspaper-website.git",
+  },
+  {
+    title: "Snake and Ladders Game",
+    category: "Programming Logic, Game Development",
+    tools:
+      "A classic digital implementation of the traditional board game. Focuses on turn-based logic, random dice generation, and rule-based movement in an interactive console-friendly format.",
+    image: "/images/snake_ladders_game.png",
+    link: "https://github.com/rachitdesaii/snake-and-ladders-game.git",
   },
 ];
 
@@ -59,7 +83,7 @@ const Work = () => {
   return (
     <div className="work-section" id="work">
       <div className="work-container section-container">
-        <h2>
+        <h2 style={{ textAlign: "center" }}>
           My <span>Projects</span>
         </h2>
 

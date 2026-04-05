@@ -34,7 +34,7 @@ const WhatIDo = () => {
         <h2 className="title">
           W<span className="hat-h2">HAT</span>
           <div>
-            I<span className="do-h2"> DO</span>
+            I<span className="do-h2"> LEARNED</span>
           </div>
         </h2>
       </div>
@@ -99,14 +99,15 @@ const WhatIDo = () => {
               <div className="what-content-flex">
                 <div className="what-tags">Python</div>
                 <div className="what-tags">Java</div>
-                <div className="what-tags">SQL</div>
-                <div className="what-tags">React.js</div>
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">REST APIs</div>
+                <div className="what-tags">Kotlin</div>
+                <div className="what-tags">Dart</div>
+                <div className="what-tags">PHP</div>
+                <div className="what-tags">.NET</div>
+                <div className="what-tags">Django</div>
+                <div className="what-tags">Android Development</div>
+                <div className="what-tags">HTML/CSS/JS</div>
+                <div className="what-tags">MySQL & SQLite</div>
                 <div className="what-tags">Git & GitHub</div>
-                <div className="what-tags">Postman</div>
-                <div className="what-tags">MySQL</div>
-                <div className="what-tags">SQLite</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -136,12 +137,14 @@ const WhatIDo = () => {
               <h5>Core strengths</h5>
               <div className="what-content-flex">
                 <div className="what-tags">Data Structures</div>
-                <div className="what-tags">Algorithms</div>
-                <div className="what-tags">OOP</div>
+                <div className="what-tags">Algorithms & OOP</div>
+                <div className="what-tags">Data Science & Analysis</div>
+                <div className="what-tags">Machine Learning</div>
+                <div className="what-tags">DBMS & OS</div>
                 <div className="what-tags">Problem Solving</div>
-                <div className="what-tags">Agile Collaboration</div>
-                <div className="what-tags">Code Reviews</div>
-                <div className="what-tags">Debugging</div>
+                <div className="what-tags">Communication</div>
+                <div className="what-tags">Team Collaboration</div>
+                <div className="what-tags">Time Management</div>
               </div>
               <div className="what-arrow"></div>
             </div>

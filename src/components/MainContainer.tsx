@@ -48,7 +48,9 @@ const MainContainer = ({ children }: PropsWithChildren) => {
                 <TechStack />
               </Suspense>
             )}
-            <Contact />
+            <div id="contactDiv">
+               <Contact />
+            </div>
           </div>
         </div>
       </div>

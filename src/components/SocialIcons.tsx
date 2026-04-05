@@ -1,17 +1,18 @@
+import { useEffect } from "react";
 import {
   FaGithub,
   FaInstagram,
   FaLinkedinIn,
-  FaYoutube,
 } from "react-icons/fa6";
 import "./styles/SocialIcons.css";
 import { TbNotes } from "react-icons/tb";
-import { useEffect } from "react";
 import HoverLinks from "./HoverLinks";
 
 const SocialIcons = () => {
   useEffect(() => {
     const social = document.getElementById("social") as HTMLElement;
+
+    if (!social) return; // Add check to be safe
 
     social.querySelectorAll("span").forEach((item) => {
       const elem = item as HTMLElement;
@@ -27,8 +28,10 @@ const SocialIcons = () => {
         currentX += (mouseX - currentX) * 0.1;
         currentY += (mouseY - currentY) * 0.1;
 
-        link.style.setProperty("--siLeft", `${currentX}px`);
-        link.style.setProperty("--siTop", `${currentY}px`);
+        if (link) {
+          link.style.setProperty("--siLeft", `${currentX}px`);
+          link.style.setProperty("--siTop", `${currentY}px`);
+        }
 
         requestAnimationFrame(updatePosition);
       };
@@ -51,7 +54,7 @@ const SocialIcons = () => {
       updatePosition();
 
       return () => {
-        elem.removeEventListener("mousemove", onMouseMove);
+        document.removeEventListener("mousemove", onMouseMove);
       };
     });
   }, []);
@@ -60,31 +63,33 @@ const SocialIcons = () => {
     <div className="icons-section">
       <div className="social-icons" data-cursor="icons" id="social">
         <span>
-          <a href="https://github.com" target="_blank" rel="noreferrer">
-            <FaGithub />
+          <a href="https://github.com/rachitdesaii" target="_blank" rel="noreferrer">
+             <FaGithub />
           </a>
         </span>
         <span>
           <a
-            href="https://linkedin.com/in/Shubham.linkedin"
+            href="https://linkedin.com/in/rachitdesai"
             target="_blank"
             rel="noreferrer"
           >
-            <FaLinkedinIn />
+             <FaLinkedinIn />
           </a>
         </span>
         <span>
-          <a href="https://youtube.com" target="_blank" rel="noreferrer">
-            <FaYoutube />
-          </a>
-        </span>
-        <span>
-          <a href="https://instagram.com" target="_blank" rel="noreferrer">
+          <a href="https://www.instagram.com/rachit_desaii/" target="_blank" rel="noreferrer">
             <FaInstagram />
           </a>
         </span>
       </div>
-      <a className="resume-button" href="/#" target="_self" rel="noreferrer">
+      <a 
+        className="resume-button" 
+        href="images/rachit_resume.jpg"
+        target="_blank"
+        rel="noreferrer"
+        data-cursor="disable"
+        style={{ textDecoration: "none" }}
+      >
         <HoverLinks text="RESUME" />
         <span>
           <TbNotes />
@@ -94,4 +99,4 @@ const SocialIcons = () => {
   );
 };
 
-export default SocialIcons;
+export default SocialIcons;

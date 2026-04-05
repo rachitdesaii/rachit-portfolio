@@ -10,48 +10,46 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Connect</h4>
             <p>
-              <a href="tel:9999999999" data-cursor="disable">
-                +91 9999999999
+              <a href="tel:+919687805064" data-cursor="disable">
+                +91 9687805064
               </a>
             </p>
             <p>
-              <a href="mailto:shubham@gmail.com" data-cursor="disable">
-                shubham@gmail.com
+              <a href="mailto:rachitdesai12@gmail.com" data-cursor="disable">
+                rachitdesai12@gmail.com
               </a>
             </p>
             <p>
               <a
-                href="https://linkedin.com/in/Shubham.linkedin"
+                href="https://linkedin.com/in/rachitdesai"
                 target="_blank"
                 rel="noreferrer"
                 data-cursor="disable"
               >
-                linkedin.com/in/Shubham.linkedin
+                linkedin.com/in/rachitdesai
               </a>
             </p>
           </div>
           <div className="contact-box">
             <h4>Education</h4>
-            <p>B.Tech (Computer Science), ABCD University</p>
-            <p>2020 - 2024 | CGPA: 8.0 / 10.0</p>
-            <h4>Certifications</h4>
-            <p>ABC Certification - Issued 2023</p>
-            <p>Python for Everybody - Coursera (University of Michigan)</p>
-            <p>SQL for Data Science - UC Davis via Coursera</p>
+            <p>BSc IT, CHARUSAT University</p>
+            <p>2022 - 2025 | CGPA: 8.58</p>
+            <h4>Address</h4>
+            <p>Ahmedabad, 382425</p>
           </div>
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://github.com"
+              href="https://github.com/rachitdesaii"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              GitHub <MdArrowOutward />
+               GitHub <MdArrowOutward />
             </a>
             <a
-              href="https://linkedin.com/in/Shubham.linkedin"
+              href="https://linkedin.com/in/rachitdesai"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -60,7 +58,7 @@ const Contact = () => {
               LinkedIn <MdArrowOutward />
             </a>
             <h2>
-              Designed and Developed <br /> by <span>Shubham Vish</span>
+              Designed and Developed <br /> by <span>Rachit Desai</span>
             </h2>
             <h5>
               <MdCopyright /> 2026

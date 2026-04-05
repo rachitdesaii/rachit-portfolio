@@ -242,3 +242,133 @@
     justify-content: left;
   }
 }
+
+/* ── Certifications Grid ── */
+.cert-section-title {
+  width: 100%;
+  text-align: center;
+  box-sizing: border-box;
+  margin-top: 80px;
+  margin-bottom: 40px;
+}
+
+h2.cert-heading {
+  font-size: 50px;
+  line-height: 50px;
+  font-weight: 400;
+  background: linear-gradient(0deg, #0d9488, #ffffff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  margin: 0;
+  display: inline-block;
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  width: 80%;
+  margin: 0 auto 80px;
+}
+
+.cert-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: background 0.3s, border-color 0.3s, transform 0.2s;
+  box-sizing: border-box;
+}
+
+.cert-card:hover {
+  background: rgba(20, 184, 166, 0.08);
+  border-color: rgba(20, 184, 166, 0.4);
+  transform: translateY(-3px);
+}
+
+.cert-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.cert-issuer {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accentColor);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.cert-date {
+  font-size: 12px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.45);
+  white-space: nowrap;
+}
+
+.cert-title {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: 0.4px;
+  margin: 0;
+  color: #ffffff;
+  flex: 1;
+}
+
+.cert-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.cert-id {
+  font-size: 11px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.3);
+  letter-spacing: 0.5px;
+  font-family: monospace;
+}
+
+.cert-skills {
+  font-size: 12px;
+  font-weight: 400;
+  color: rgba(20, 184, 166, 0.85);
+  letter-spacing: 0.3px;
+}
+
+@media only screen and (max-width: 1024px) {
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr);
+    width: 90%;
+  }
+
+  .cert-section-title {
+    padding-left: 5%;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .cert-grid {
+    grid-template-columns: 1fr;
+    width: calc(100% - 25px);
+    margin: 0 0 40px;
+  }
+
+  .cert-section-title {
+    padding-left: 5%;
+  }
+
+  h2.cert-heading {
+    font-size: 36px;
+  }
+}
