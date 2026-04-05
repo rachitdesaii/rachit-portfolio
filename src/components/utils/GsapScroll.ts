@@ -10,6 +10,8 @@ export function setCharTimeline(
     intensity = Math.random();
   }, 200);
   const tl1 = gsap.timeline({
+    lazy: true,
+    overwrite: "auto",
     scrollTrigger: {
       trigger: ".landing-section",
       start: "top top",
@@ -19,6 +21,8 @@ export function setCharTimeline(
     },
   });
   const tl2 = gsap.timeline({
+    lazy: true,
+    overwrite: "auto",
     scrollTrigger: {
       trigger: ".about-section",
       start: "center 55%",
@@ -28,6 +32,8 @@ export function setCharTimeline(
     },
   });
   const tl3 = gsap.timeline({
+    lazy: true,
+    overwrite: "auto",
     scrollTrigger: {
       trigger: ".whatIDO",
       start: "top top",
@@ -134,6 +140,8 @@ export function setCharTimeline(
 
 export function setAllTimeline() {
   const careerTimeline = gsap.timeline({
+    lazy: true,
+    overwrite: "auto",
     scrollTrigger: {
       trigger: ".career-section",
       start: "top 30%",

@@ -28,26 +28,26 @@ const setCharacter = (
           async (gltf) => {
             character = gltf.scene;
             await renderer.compileAsync(character, camera, scene);
+            // Pre-create standard materials if needed to avoid redundant cloning
+            const shirtColor = new THREE.Color("#8B4513");
+            const pantColor = new THREE.Color("#000000");
+
             character.traverse((child: any) => {
               if (child.isMesh) {
                 const mesh = child as THREE.Mesh;
-
-                // Change clothing colors to match site theme
+                
                 if (mesh.material) {
-                  if (mesh.name === "BODY.SHIRT") { // The shirt mesh
+                  const meshName = mesh.name;
+                  if (meshName === "BODY.SHIRT" || meshName === "Pant") {
                     const newMat = (mesh.material as THREE.Material).clone() as THREE.MeshStandardMaterial;
-                    newMat.color = new THREE.Color("#8B4513");
-                    mesh.material = newMat;
-                  } else if (mesh.name === "Pant") {
-                    const newMat = (mesh.material as THREE.Material).clone() as THREE.MeshStandardMaterial;
-                    newMat.color = new THREE.Color("#000000");
+                    newMat.color = meshName === "BODY.SHIRT" ? shirtColor : pantColor;
                     mesh.material = newMat;
                   }
                 }
 
                 child.castShadow = true;
                 child.receiveShadow = true;
-                mesh.frustumCulled = false;
+                mesh.frustumCulled = true; // Optimization: Enable frustum culling
               }
             });
             resolve(gltf);
